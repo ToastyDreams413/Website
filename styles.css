@@ -2833,6 +2833,11 @@ a.honor-card:focus-visible {
     color: rgb(150, 175, 181);
 }
 
+/* Spaces out stacked name/date pairs when one card lists several credentials. */
+.honor-date + .honor-meta {
+    margin-top: 0.75rem;
+}
+
 .honor-desc {
     margin-top: 0.85rem;
     font-size: 1rem;
@@ -2853,6 +2858,32 @@ a.honor-card:focus-visible {
 
 .honor-card:hover .honor-verify {
     text-decoration: underline;
+}
+
+/* A card holding several credentials can't be one link (anchors don't nest),
+   so it becomes a <div> with a link per credential instead. */
+.honor-links {
+    margin-top: auto;
+    padding-top: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 1.25rem;
+}
+
+.honor-link {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #50c9c3;
+    text-decoration: none;
+}
+
+.honor-link:hover {
+    text-decoration: underline;
+}
+
+.honor-link:focus-visible {
+    outline: 2px solid #E7DFDD;
+    outline-offset: 3px;
 }
 
 /* ===== Outside of Work ===== */
